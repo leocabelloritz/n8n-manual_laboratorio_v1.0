@@ -1,0 +1,191 @@
+MANUAL DE METODOLOGÍAS ANALÍTICAS Y CONTROL DE CALIDAD - BIOLAB ANALYTICS
+Versión 4.2 - Actualizada en mayo de 2026
+
+1. INTRODUCCIÓN Y CULTURA DE ASEGURAMIENTO DE CALIDAD
+Bienvenido al Laboratorio de Control de Calidad de BioLab Analytics. Este manual tiene como objetivo presentar las metodologías oficiales, directrices técnicas y criterios de aceptación para los análisis químicos ejecutados en nuestras instalaciones.
+
+BioLab Analytics es un laboratorio de alta complejidad enfocado en el análisis biotecnológico e industrial, con la misión de garantizar la máxima pureza y cumplimiento normativo de las materias primas y productos terminados.
+
+Nuestros valores fundamentales son: trazabilidad absoluta, rigor científico, seguridad en el laboratorio y mejora continua bajo normas GMP/BPM.
+
+Esperamos que todos los analistas lean este manual atentamente, pues sirve como la guía principal para la resolución de dudas cotidianas sobre los ensayos de laboratorio.
+
+La Dirección Técnica y Jefatura de Laboratorio están disponibles de lunes a viernes, de 08:30 a 17:30, a través del e-mail qa@biolabanalytics.cl o por el sistema de gestión LIMS interno.
+
+2. ESPECTROCOPIA INFRARROJA (FTIR) Y VERIFICACIÓN DE IDENTIDAD
+La técnica de Espectroscopía Infrarroja por Transformada de Fourier (FTIR) se aplica obligatoriamente como primer filtro de identidad para todas las materias primas sólidas y líquidas que ingresen al laboratorio.
+
+El análisis debe realizarse utilizando el Espectrómetro FTIR acoplado al accesorio de Atenuación Total Reflectante (ATR) de diamante, asegurando que no se requiera preparación de muestra previa.
+
+El analista debe registrar obligatoriamente 3 (tres) pasos de calibración en la bitácora digital: limpieza del cristal con alcohol isopropílico, escaneo del Background (aire ambiental) y verificación de la señal de fondo.
+
+La adquisición del espectro se debe realizar en la región media del infrarrojo, cubriendo un rango estricto de 4000 a 400 cm⁻¹, con una resolución mínima de 4 cm⁻¹ y un total de 32 escaneos acumulados.
+
+El software del equipo ejecutará una comparación automática contra la biblioteca espectral de referencia interna del laboratorio.
+
+Criterio de Aceptación: El índice de correlación o factor de similitud (Match Factor) con el espectro estándar de la biblioteca debe ser igual o superior al 95.0% para aprobar la identidad de la sustancia.
+
+3. ESPECTROSCOPÍA RAMAN PARA MATERIAS PRIMAS COMPLEJAS
+La empresa adopta el sistema de Espectroscopía Raman para la identificación de polimorfos, compuestos orgánicos en solución acuosa y materias primas recibidas en envases transparentes donde no se deba abrir el empaque primario.
+
+Todos los análisis se realizan utilizando el Espectrómetro Raman portátil con un láser de excitación de 785 nm. No se permite realizar mediciones sin el uso de gafas de protección ocular de densidad óptica (OD) superior a 6.
+
+La calibración del equipo debe ser previamente autorizada y ejecutada al inicio del turno utilizando un estándar de Silicio puro, verificando que el pico característico se sitúe exactamente en los 520.7 cm⁻¹.
+
+El tiempo de exposición de la muestra puede ser configurado por el analista entre 1 y 10 segundos, dependiendo de la fluorescencia del compuesto, realizando un promedio de 5 acumulaciones por ensayo.
+
+Al final del análisis, si el compuesto presenta una fluorescencia excesiva que sature la señal y no permita la identificación, el ensayo será anulado y la muestra deberá derivarse obligatoriamente a la técnica de FTIR descrita en el apartado 2.
+
+4. MEDICIÓN DE PH Y POTENCIOMETRÍA EN MEDIOS ACUOSOS
+El laboratorio opera la medición de pH para el control de aguas de proceso, soluciones reguladoras (buffers) y productos intermedios líquidos mediante electrodos de vidrio combinados.
+   * Calibración obligatoria: Se requiere una calibración de tres puntos antes de iniciar cualquier tanda de análisis, utilizando soluciones reguladoras certificadas de pH 4.01, 7.00 y 10.01.
+   * Verificación de Pendiente: El equipo calculará la pendiente de calibración de forma interna. No se autorizará el uso del pH-metro si el Slope es inferior al 95% o superior al 102%.
+   * Lavado del Electrodo: El electrodo debe ser lavado exhaustivamente con agua desionizada entre cada medición y secado suavemente con papel absorbente grado óptico, estando terminantemente prohibido frotar el bulbo de vidrio.
+
+Para los análisis de productos químicos comerciales o intermedios de proceso, la temperatura de la muestra debe estabilizarse obligatoriamente a 25.0°C ± 0.5°C mediante el uso de un baño termorregulado antes de sumergir el electrodo.
+
+5. DETERMINACIÓN DE HUMEDAD POR GRAVIMETRÍA EN ESTUFA
+Todos los productos sólidos (como Sal de Cahuil y sus variedades saborizadas con Merkén o Orégano) tienen derecho a una determinación de humedad por pérdida de peso tras secado térmico directo.
+
+* Cómo solicitar/ejecutar el ensayo: La muestra debe ser pesada en una balanza analítica calibrada con una precisión de 0.1 mg, utilizando placas de Petri de vidrio o crisoles de porcelana previamente secados en estufa.
+* Reglas de pesaje fraccionado: El procedimiento estándar exige pesar una masa inicial de muestra de 5.0000 g ± 0.1000 g. El secado se realiza bajo las siguientes reglas operativas estrictas:
+         - El período inicial de secado en la estufa no podrá ser inferior a cuatro (4) horas continuas.
+         - La temperatura de la estufa debe regularse estrictamente a 105°C ± 2°C para evitar la degradación del analito.
+* Enfriamiento de la muestra: Queda terminantemente prohibido pesar la muestra inmediatamente después de retirarla de la estufa. Debe transferirse al desecador con sílica gel activa por un tiempo mínimo de 30 minutos.
+* Cálculo del porcentaje: La fórmula aplicada en el sistema LIMS es % Humedad = ((Masa Inicial - Masa Seca) / Masa Inicial) * 100.
+* Criterio de Aceptación: El límite máximo permisible para productos de sal artesanal es de 3.50% de humedad, reportado con dos decimales.
+
+6. CROMATOGRAFÍA LÍQUIDA DE ALTA RESOLUCIÓN (HPLC)
+BioLab Analytics cuenta con sistemas HPLC con detector UV-Vis y de Arreglo de Diodos (DAD) para la cuantificación de principios activos y conservantes. Los análisis se activan según el plan de muestreo semanal.
+
+6.1. Cuantificación de Conservantes en Matriz Líquida
+Utilizamos una columna cromatográfica C18 de fase reversa (150 mm x 4.6 mm, 5 µm). El flujo de la fase móvil está establecido en 1.0 mL/min de forma constante.
+
+La fase móvil consiste en una mezcla de Acetonitrilo y Agua acidificada con 0.1% de Ácido Fórmico. El analista puede modificar la proporción de forma isométrica o en gradiente según la hoja de método oficial cargada en el software cromatográfico.
+
+6.2. Preparación de Estándares de Calibración
+El ensayo exige la preparación de una curva de calibración de 5 puntos de concentración conocida. Las soluciones estándar deben ser preparadas con matraces volumétricos de Clase A.
+
+La reproducibilidad del sistema se evaluará inyectando el estándar intermedio 5 veces consecutivas. La Desviación Estándar Relativa (RSD) del área de los picos cromatográficos debe ser inferior al 2.0% para validar el sistema.
+
+6.3. Verificación de Presión del Sistema
+El sistema HPLC cuenta con un monitoreo de presión constante en la bomba. La presión operativa normal no debe exceder los 400 bar durante el análisis.
+
+Si la presión aumenta por encima de los 450 bar, el software detendrá la secuencia automáticamente para proteger la columna de sobrepresiones destructivas.
+
+6.4. Limpieza de ColumnaPost-Análisis
+Para los analistas que finalicen una secuencia de HPLC, se establece una rutina obligatoria de lavado inyectando una mezcla de Agua:Metanol (50:50) durante 30 minutos, seguida de Metanol 100% durante otros 30 minutos.
+
+Esta operación previene la precipitación de sales buffer del método anterior dentro de los capilares y la columna cromatográfica.
+
+6.5. Software de Datos Cromatográficos (CDS)
+El laboratorio utiliza un software centralizado que cumple con la norma 21 CFR Parte 11 de integridad de datos. El analista tiene acceso a su perfil individual de usuario.
+
+El "Audit Trail" (pista de auditoría) permanece activo de forma permanente. Está terminantemente prohibido borrar cromatogramas, reprocesar integraciones de picos sin justificación escrita o modificar las líneas base de forma manual injustificada.
+
+6.6. Verificación del Detector UV-Vis
+Los analistas de HPLC deben verificar la lámpara de deuterio del detector antes de iniciar la jornada. La intensidad de la energía emitida debe superar los umbrales mínimos del fabricante.
+
+Para la cuantificación estándar, la longitud de onda de detección se fijará de manera estricta a 254 nm o 210 nm según la naturaleza química del analito.
+
+7. CROMATOGRAFÍA DE GASES CON DETECTOR FID (GC-FID)
+BioLab Analytics garantiza la cuantificación de solventes residuales y ácidos grasos mediante sistemas GC-FID con inyectores Split/Splitless. 
+
+Las muestras de solventes inflamables deben ser manejadas dentro de las campanas de extracción de gases obligatoriamente y los viales deben sellarse herméticamente con septos de teflón en menos de 48 horas de su preparación.
+
+7.1. Análisis de Solventes Residuales
+Para compuestos volátiles, se utiliza una columna capilar de fase estacionaria de Polietilenglicol (30 m x 0.25 mm, 0.25 µm). El gas de arrastre oficial es Helio grado 5.0 de alta pureza.
+
+La temperatura del inyector se fija a 220°C y el detector FID a 250°C. El flujo de hidrógeno al detector debe ser de 40 mL/min y el de aire de 400 mL/min sin excepción.
+
+7.2. Programa de Temperatura del Horno
+El perfil térmico del horno cromatográfico se inicia a 40°C por 5 minutos, seguido de una rampa ascendente de 10°C por minuto hasta alcanzar los 200°C, manteniendo esta temperatura final por 10 minutos.
+
+7.3. Inyección por Espacio de Cabeza (Headspace)
+Para muestras sólidas insolubles, se utilizará un muestreador automático de Headspace. Los viales se equilibrarán térmicamente a 80°C durante un tiempo de 45 minutos antes de la extracción e inyección del gas.
+
+7.4. Mantenimiento del Liner e Inyector
+El liner de vidrio del inyector debe ser reemplazado por el analista cada 100 inyecciones o cuando se observe una pérdida de resolución en los picos más volátiles. El uso de septos de silicona de purga baja es obligatorio.
+
+7.5. Gases de Soporte y Seguridad
+Las líneas de gas (Hidrógeno, Helio y Aire comprimido) deben comprobarse con detector electrónico de fugas todas las mañanas. Las fugas de Hidrógeno representan un riesgo de explosión crítico y detendrán el laboratorio.
+
+El analista debe verificar que la presión de los cilindros de gas en la central exterior nunca sea inferior a 20 bar; de lo contrario, se procederá al cambio inmediato del cilindro.
+
+8. VALORACIÓN TITULOMÉTRICA DE ACIDEZ TOTAL
+El laboratorio exige un control estricto de la acidez en materias primas reactivas mediante titulaciones volumétricas ácido-base manuales y automatizadas.
+
+Código de Ensayo: MET-VOL-01. El indicador estándar utilizado en volumetrías manuales es la Fenolftaleína en solución alcohólica al 1%.
+
+Evitar la sobre-titulación: El analista debe dosificar el agente titulante (Hidróxido de Sodio 0.1 N estandarizado) gota a gota bajo agitación constante. 
+
+El punto final de la titulación se define por la aparición de un viraje de color rosa pálido persistente por al menos 30 segundos. 
+
+Cualquier sobrepaso de color (rosa intenso o fucsia) invalidará el volumen gastado y dará lugar a la repetición inmediata del análisis químico.
+
+Canal de eliminación de residuos: Las soluciones neutralizadas resultantes del análisis deben disponerse de forma segura en los bidones de almacenamiento de residuos químicos acuosos no peligrosos. 
+
+El desecho directo en el lavadero de laboratorio está terminantemente prohibido y constituye una falta grave contra las políticas ambientales de la empresa.
+
+9. DETERMINACIÓN DE CENIZAS TOTALES POR CALCINACIÓN
+Los materiales orgánicos y productos terminados son sometidos a procesos de incineración en mufla para determinar el contenido de materia inorgánica no volátil residual.
+
+Los crisoles de porcelana suministrados son de uso estrictamente profesional y deben tararse previamente en la mufla a 600°C por 2 horas antes de recibir la muestra.
+
+La instalación de crisoles húmedos o su manipulación con pinzas de metal que no sean de acero inoxidable limpio está prohibida por riesgo de contaminación por óxidos. 
+
+El acceso a la mufla a temperaturas superiores a los 200°C debe realizarse utilizando guantes de alta temperatura de aramida y careta protectora completa.
+
+Pesajes finales: El analista debe enfriar el crisol calcinado en el desecador y realizar el pesaje final cada 60 minutos hasta lograr "peso constante" (diferencia de masa inferior a 0.5 mg entre dos pesajes sucesivos).
+
+Confidencialidad de Datos de Rendimiento: Todos los resultados analíticos brutos obtenidos de las balanzas deben transcribirse de inmediato a las hojas de cálculo validadas o al módulo LIMS. 
+
+La alteración o borrado de datos originales en las libretas de laboratorio somete al analista a sanciones graves y despido inmediato por fraude científico.
+
+Para calcular el porcentaje de cenizas totales, se divide la masa del residuo calcinado entre la masa inicial de la muestra seca y se multiplica por cien.
+
+10. DETERMINACIÓN DE DENSIDAD Y GRAVEDAD ESPECÍFICA
+BioLab Analytics ejecuta el control físico de líquidos mediante la determinación de la densidad absoluta y gravedad específica utilizando picnómetros de vidrio calibrados de 25 mL de capacidad.
+
+El ciclo de calibración del picnómetro con agua destilada desgasificada se realiza dos veces al año (marzo y septiembre) para mantener el volumen exacto registrado.
+
+La medición se basa en el pesaje del picnómetro vacío y seco, seguido del pesaje del picnómetro lleno con la muestra líquida a evaluar a una temperatura controlada.
+
+Plan de Control de Temperatura: El picnómetro con la muestra debe estabilizarse en un baño termostático a 20.0°C o 25.0°C según la especificación del cliente durante 20 minutos antes del enrase final.
+
+Presupuesto para Roturas: Todo analista que supere el período de inducción técnica tiene acceso al stock de vidriería de precisión intercambiable del laboratorio. 
+
+Los picnómetros e instrumental de cuarzo roto por negligencia operativa deben reportarse inmediatamente al supervisor para gestionar la reposición con cargo al presupuesto de insumos del área correspondiente.
+
+11. MEDICIÓN DE ÍNDICE DE REFRACCIÓN POR REFRACTOMETRÍA
+La empresa evalúa la pureza de aceites esenciales, solventes orgánicos puros y soluciones azucaradas (grados Brix) a través de refractómetros digitales de mesa de alta precisión con control de temperatura Peltier integrado.
+
+El cálculo del índice de refracción ($nD$) está condicionado al control riguroso de la longitud de onda de la línea D del Sodio (589.3 nm) emitida internamente por el sistema óptico del equipo de medición.
+
+La calibración del prisma del refractómetro se ejecuta diariamente utilizando agua destilada ultra-pura, la cual debe arrojar un valor de lectura exacto de 1.33299 a una temperatura de referencia de 20.00°C.
+
+Los analistas deben limpiar el prisma óptico utilizando únicamente solventes suaves (como etanol al 70%) y paños de microfibra especiales para óptica, quedando prohibido el uso de papel toalla común que pueda rayar la superficie del cristal.
+
+12. ENSAYOS DE DISOLUCIÓN PARA FORMAS SÓLIDAS
+Cuando haya necesidad de evaluar la tasa de liberación de componentes activos en matrices sólidas o tabletas, el analista debe ejecutar el ensayo utilizando el aparato de disolución de paletas o canastillos.
+
+La empresa opera equipos de disolución automatizados conformes a la farmacopea oficial USP, programando el volumen del medio de disolución a 900 mL o 1000 mL por vaso.
+
+Medio de Disolución: Se utiliza típicamente Ácido Clorhídrico 0.1 N, Buffer de Fosfato de pH 6.8 o agua desionizada purificada, mantenida bajo agitación constante a una temperatura interna de 37.0°C ± 0.5°C para simular condiciones fisiológicas.
+
+Toma de Muestras: Las alícuotas de medio deben extraerse en los tiempos preestablecidos (ej. 5, 15, 30 y 45 minutos) a través de jeringas equipadas con filtros de porosidad de 0.45 µm para detener partículas no disueltas.
+
+Reembolso de Soluciones Estándar: Los gastos de reactivos y estándares de referencia certificados por agencias internacionales deben rendirse en el sistema ERP con sus respectivos certificados de lote anexados.
+
+El análisis cuantitativo final de las alícuotas filtradas se realiza típicamente acoplando las lecturas directamente al espectrofotómetro UV-Vis o al sistema HPLC del laboratorio.
+
+13. ESPECTROFOTOMETRÍA UV-VIS PARA CUANTIFICACIÓN DIRETA
+En caso de que se requiera la cuantificación rápida de un compuesto cromóforo en solución pura, el analista ejecutará lecturas directas en el Espectrofotómetro de doble haz.
+
+Absorbancia y Ley de Beer: El análisis se basa en medir la atenuación de la radiación electromagnética monocromática al atravesar la celda de la muestra. La absorbancia medida debe encontrarse idealmente en el rango lineal de 0.2 a 0.8 unidades de absorbancia.
+
+Celdas de Medición: Para lecturas en la región Ultravioleta (200 nm a 340 nm), es obligatorio el uso exclusivo de celdas de cuarzo puro. Las celdas de vidrio común o poliestireno solo se permiten para mediciones en la región Visible (340 nm a 800 nm).
+
+Entrevista Técnica de Desviación: Si se detecta una deriva en la línea base (Baseline Drift) superior a 0.002 UA/hora, el analista debe suspender los ensayos y notificar al ingeniero de servicio técnico para la calibración del sistema de espejos del equipo.
+
+El cálculo final de la concentración se realiza de manera automática interpolando el valor de absorbancia de la muestra dentro de la curva de calibración lineal previamente almacenada.
